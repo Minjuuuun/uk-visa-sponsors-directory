@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://minjuuuun.github.io/uk-visa-sponsors-directory/sitemap.xml
